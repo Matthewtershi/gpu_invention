@@ -1,0 +1,27 @@
+# Data and secrets
+data/*.csv
+data/*.parquet
+!data/.gitkeep
+!data/dcgm_sample.csv
+kaggle.json
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
